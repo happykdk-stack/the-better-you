@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English-first chapterbook on self-awareness, small habits, and better decisions. Includes a Korean edition.">
+  <meta name="color-scheme" content="light">
+  <title>The Better You | A Personal Growth Chapterbook</title>
+  <style>
+    :root {
+      --paper: #f5f1e8;
+      --sheet: #fffcf6;
+      --ink: #252c25;
+      --secondary: #505d52;
+      --forest: #173d32;
+      --forest-deep: #102d25;
+      --cream: #fff8e7;
+      --gold: #eac18b;
+      --bronze: #825027;
+      --line: #d9d3c4;
+      --serif: Georgia, "Noto Serif CJK KR", "Batang", serif;
+      --sans: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.9 var(--sans);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    button { font: inherit; }
+    [hidden] { display: none !important; }
+    h1, h2, h3, p, blockquote, dl, dd { margin: 0; }
+    .skip-link {
+      position: fixed;
+      z-index: 2;
+      top: .75rem;
+      left: .75rem;
+      padding: .45rem 1rem;
+      background: var(--sheet);
+      transform: translateY(-200%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .cover {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border-bottom: 5px solid var(--gold);
+      background: linear-gradient(120deg, var(--forest-deep), var(--forest) 75%);
+      color: var(--cream);
+    }
+    .cover::after {
+      position: absolute;
+      z-index: -1;
+      top: 51%;
+      right: -10rem;
+      width: min(52vw, 42rem);
+      aspect-ratio: 1;
+      border: 1px solid #eac18b60;
+      border-radius: 50%;
+      box-shadow: 0 0 0 2.5rem #eac18b14, 0 0 0 5rem #eac18b0e, 0 0 0 7.5rem #eac18b0a;
+      transform: translateY(-50%);
+      content: "";
+    }
+    .cover-inner {
+      width: min(100% - 3rem, 70rem);
+      margin-inline: auto;
+      padding-block: clamp(3.5rem, 9vw, 8rem);
+    }
+    .eyebrow {
+      color: var(--bronze);
+      font-size: .77rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      line-height: 1.5;
+    }
+    .cover .eyebrow { color: var(--gold); }
+    .cover h1 {
+      max-width: 10ch;
+      margin: .18em 0 .26em;
+      font: 400 clamp(4rem, 10.6vw, 9.5rem)/.86 var(--serif);
+      letter-spacing: -.064em;
+    }
+    .cover h1 em { display: block; color: var(--gold); font-weight: 400; }
+    .cover-subtitle { font: 600 clamp(1.15rem, 2.6vw, 1.65rem)/1.55 var(--serif); }
+    .cover-description { margin-top: .55rem; color: #f6e9d4; }
+    .cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.25rem; margin-top: 1.65rem; }
+    .cover-actions a { background: var(--gold); color: var(--forest-deep); padding: .44rem 1.05rem; text-decoration: none; font-weight: 750; }
+    .cover-actions .language-switch { padding: .29rem .76rem; border: 1px solid #eac18b85; text-decoration: none; }
+    .cover-actions .language-switch:hover { background: #ffffff14; }
+    .cover-actions a:hover { background: var(--cream); }
+    .cover-actions button { padding: .35rem .1rem; border: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: .24em; cursor: pointer; }
+    .book {
+      display: grid;
+      grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr);
+      align-items: start;
+      gap: clamp(2rem, 6vw, 5.5rem);
+      width: min(100% - 3rem, 70rem);
+      margin: 3.2rem auto 4.5rem;
+    }
+    .contents { position: sticky; top: 1.5rem; }
+    .contents h2 { font: 700 1.28rem/1.4 var(--serif); }
+    .contents ol { margin: .75rem 0 0; padding: 0; list-style: none; }
+    .contents li { border-top: 1px solid var(--line); }
+    .contents li:last-child { border-bottom: 1px solid var(--line); }
+    .contents li a {
+      display: grid;
+      grid-template-columns: 1.9rem 1fr;
+      gap: .3rem;
+      align-items: baseline;
+      padding: .74rem .15rem;
+      font-size: .94rem;
+      line-height: 1.5;
+      text-decoration: none;
+    }
+    .contents li a:hover { color: var(--bronze); text-decoration: underline; }
+    .contents li span { color: var(--bronze); font-size: .75rem; font-weight: 700; }
+    main { min-width: 0; }
+    .chapter + .chapter, .closing { margin-top: 4.2rem; padding-top: 3.5rem; border-top: 1px solid var(--line); }
+    .chapter h2 {
+      margin-top: .26em;
+      color: var(--forest-deep);
+      font: 400 clamp(2.4rem, 5.1vw, 4.25rem)/1.03 var(--serif);
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+    .chapter-deck { margin-top: 1rem; color: var(--forest); }
+    .chapter-deck p:first-child { font: italic 1.23rem/1.35 var(--serif); }
+    .chapter-deck p + p { margin-top: .3rem; font-size: .94rem; }
+    .chapter section { margin-top: 2rem; }
+    .chapter h3, .closing h2 { margin-bottom: .55rem; color: var(--forest-deep); font: 700 1.26rem/1.5 var(--serif); }
+    .story p + p, .closing p + p { margin-top: .85em; }
+    .message { background: var(--sheet); border-left: 3px solid var(--bronze); padding: 1.2rem clamp(1rem, 4vw, 1.8rem); }
+    .message h3 { color: var(--bronze); font: 750 .79rem/1.45 var(--sans); letter-spacing: .08em; }
+    .message blockquote { color: var(--forest); font: italic clamp(1.23rem, 2.7vw, 1.55rem)/1.45 var(--serif); }
+    .message > p { margin-top: .65rem; font-size: .93rem; }
+    .vocabulary dl { margin-top: .4rem; }
+    .vocabulary dl > div {
+      display: grid;
+      grid-template-columns: minmax(7rem, .32fr) 1fr;
+      gap: .1rem .8rem;
+      padding: .56rem 0;
+      border-top: 1px solid var(--line);
+      line-height: 1.55;
+    }
+    .vocabulary dl > div:last-child { border-bottom: 1px solid var(--line); }
+    .vocabulary dt { color: var(--forest); font: 700 1.04rem/1.5 var(--serif); }
+    .vocabulary dd { color: var(--secondary); font-size: .91rem; }
+    .exercise { padding: 1.2rem clamp(1rem, 4vw, 1.65rem); background: #e7ede2; }
+    .exercise ol { padding-left: 1.4rem; margin: .5rem 0 0; }
+    .exercise li + li { margin-top: .23rem; }
+    .daily-story + .daily-story { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+    .daily-story h3 { margin-top: .25rem; }
+    .daily-story .message, .daily-story .exercise { margin-top: .9rem; }
+    .closing a { display: inline-block; margin-top: 1rem; font-size: .9rem; }
+    .footer { display: flex; justify-content: center; border-top: 1px solid var(--line); padding: 1.2rem; color: var(--forest); font: italic 1.03rem/1.5 var(--serif); }
+    @media (max-width: 760px) {
+      .cover-inner, .book { width: min(100% - 2.25rem, 38rem); }
+      .cover::after { right: -9rem; width: 22rem; }
+      .book { display: block; margin-top: 2rem; }
+      .contents { position: static; margin-bottom: 2.6rem; }
+      .chapter + .chapter, .closing { margin-top: 3rem; padding-top: 2.55rem; }
+    }
+    @media (max-width: 360px) {
+      .vocabulary dl > div { grid-template-columns: 1fr; }
+    }
+    @media print {
+      @page { margin: 17mm; }
+      body, .cover, .message, .exercise { background: white; color: black; }
+      body { font-size: 10.5pt; line-height: 1.55; }
+      .cover::after, .cover-actions, .skip-link, .closing a, .footer { display: none; }
+      .cover { border-bottom: 2px solid var(--bronze); }
+      .cover-inner, .book { width: 100%; }
+      .cover-inner { padding-block: 22mm 12mm; }
+      .cover h1 { font-size: 70pt; }
+      .cover h1 em, .cover .eyebrow, .cover-description { color: var(--forest); }
+      .book { display: block; margin: 8mm 0 0; }
+      .contents { position: static; margin-bottom: 0; }
+      .chapter { break-before: page; }
+      .chapter h2 { font-size: 30pt; }
+      .chapter + .chapter { padding-top: 0; margin-top: 0; border: 0; }
+      .chapter section { margin-top: 4mm; }
+      .message, .exercise { padding: 2mm 4mm; }
+      .chapter header, .message, .exercise, .vocabulary dl > div { break-inside: avoid; }
+      h2, h3 { break-after: avoid; }
+      .closing { margin-top: 6mm; padding-top: 4mm; }
+    }
+  </style>
+</head>
+<body>
+  <div data-edition="en" lang="en" data-title="The Better You | A Personal Growth Chapterbook">
+  <a class="skip-link" href="#chapter-1">Skip to the book</a>
+  <header class="cover" id="cover">
+    <div class="cover-inner">
+      <p class="eyebrow">A personal growth chapterbook</p>
+      <h1 lang="en">The Better <em>You</em></h1>
+      <p class="cover-subtitle">Understand yourself, build small habits, and make better decisions</p>
+      <div class="cover-actions">
+        <a href="#contents">Table of contents</a>
+        <button type="button" onclick="window.print()">Print or save as PDF</button>
+        <button type="button" class="language-switch" data-language="ko" lang="ko" hidden>한국어로 읽기</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="book">
+    <nav class="contents" id="contents" aria-labelledby="contents-title">
+      <h2 id="contents-title">Contents</h2>
+      <ol>
+        <li><a href="#chapter-1"><span>01</span> The Power of Self-Awareness</a></li>
+        <li><a href="#chapter-2"><span>02</span> The Hidden Power of Small Habits</a></li>
+        <li><a href="#chapter-3"><span>03</span> The Art of Making Better Decisions</a></li>
+        <li><a href="#daily-stories"><span aria-hidden="true">+</span> Daily Stories</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <article class="chapter" id="chapter-1" aria-labelledby="chapter-1-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 01</p>
+          <h2 id="chapter-1-title" lang="en">The Power of Self-Awareness</h2>
+          <div class="chapter-deck">
+            <p lang="en">The Person You Haven't Fully Met</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>The Story</h3>
+          <p>While reviewing a report due to go to a customer the next day, a team leader noticed a missing table. He called over the employee who had prepared it. “How did you miss something this basic again?” he asked. When the employee started to explain, he cut them off and fixed the report himself. The table took only a few minutes to add, yet he was still angry after the meeting. Why had it bothered him so much?</p>
+          <p>Before leaving work, he wrote down the thoughts that had gone through his mind. “If I don’t check everything myself, something else will slip through.” “If there’s a problem with the customer, I’ll have to explain it.” Reading those lines, he realized how much he feared losing control of the situation. That fear had led him to jump to a conclusion before hearing the employee’s explanation.</p>
+          <p>A few days later, another report was missing a table. This time he paused before speaking. “Could we look together at where the table dropped out?” he asked. The employee explained that the shared folder contained two templates and neither was clearly marked as current. Together they identified the current version and agreed on what to check before sending the next report.</p>
+          <p>He had changed his first response to a mistake. When he noticed his shoulders tense and heard his voice start to rise, he could pause long enough to name what worried him. That pause gave him a chance to hear what had happened and find out what support the employee needed.</p>
+        </section>
+
+        <section class="message">
+          <h3>Key Message</h3>
+          <blockquote lang="en">“The better you understand yourself, the more intentionally you can choose how to respond to the world.”</blockquote>
+        </section>
+
+        <section class="vocabulary">
+          <h3>Key Vocabulary</h3>
+          <dl>
+            <div><dt lang="en">Overlook</dt><dd>To miss or fail to notice something.</dd></div>
+            <div><dt lang="en">Self-awareness</dt><dd>An understanding of your own feelings, motives, and behavior.</dd></div>
+            <div><dt lang="en">Reflect on</dt><dd>To think carefully about an experience or idea.</dd></div>
+            <div><dt lang="en">Motivation</dt><dd>The reason or desire that drives you to act.</dd></div>
+            <div><dt lang="en">Deliberate</dt><dd>Done intentionally and with care.</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>Practice · Reflect on your response</h3>
+          <ol>
+            <li>Think of an uncomfortable moment today. Describe what happened in one sentence.</li>
+            <li>Write down what you felt and how you responded. Then name one worry that may have shaped your response.</li>
+            <li>If the situation happened again, what question would you want to ask first? Write it down.</li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="chapter" id="chapter-2" aria-labelledby="chapter-2-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 02</p>
+          <h2 id="chapter-2-title" lang="en">The Hidden Power of Small Habits</h2>
+          <div class="chapter-deck">
+            <p lang="en">Design Your Life, Not Just Your Goals</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>The Story</h3>
+          <p>Sujin decided to study English for 30 minutes after work each day. On Monday, she opened her textbook and finished the first page. On Tuesday, she turned on the television during dinner. On Wednesday, she spent the evening answering phone notifications. A few days later, she had to stop and think about where she had left the book.</p>
+          <p>Sujin paid attention to what she did after dinner. Whenever she sat on the sofa, the remote was within reach and her phone was beside her. To study, she had to find the book in a drawer and figure out where she had stopped. That evening, she left the book open on the dining table and marked the next sentence. She silenced nonessential notifications around dinner and moved her phone charger near the front door.</p>
+          <p>The next evening, after clearing her plate, she returned to the table and saw the marked sentence. She read it aloud twice. On evenings when she had time, she read a little further. When she got home late, she stopped after one sentence. Before walking away, she left the book open at the place where she would start next time.</p>
+          <p>Her days were still busy. With the book already open and her phone out of reach, she had fewer decisions to make before she could begin. Preparing the first step ahead of time made it easier to study even on a tiring evening.</p>
+        </section>
+
+        <section class="message">
+          <h3>Key Message</h3>
+          <blockquote lang="en">“When your environment supports your intentions, discipline becomes less of a daily battle.”</blockquote>
+        </section>
+
+        <section class="vocabulary">
+          <h3>Key Vocabulary</h3>
+          <dl>
+            <div><dt lang="en">Ambitious</dt><dd>Requiring a great deal of effort or aiming high.</dd></div>
+            <div><dt lang="en">Enthusiasm</dt><dd>Strong interest and eagerness.</dd></div>
+            <div><dt lang="en">Obstacle</dt><dd>Something that gets in the way of progress.</dd></div>
+            <div><dt lang="en">Desirable</dt><dd>Worth having or wanting.</dd></div>
+            <div><dt lang="en">Determination</dt><dd>A firm resolve to do something.</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>Practice · Make the first step easy</h3>
+          <ol>
+            <li>Choose one habit and define a first step small enough to take on a busy day.</li>
+            <li>Pick a time and place. Put what you need where you can see it, and move a common distraction out of reach.</li>
+            <li>Try it once tomorrow. If you struggled to start, identify where you got stuck and change that part of the setup.</li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="chapter" id="chapter-3" aria-labelledby="chapter-3-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 03</p>
+          <h2 id="chapter-3-title" lang="en">The Art of Making Better Decisions</h2>
+          <div class="chapter-deck">
+            <p lang="en">Clarity Before Confidence</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>The Story</h3>
+          <p>When more customers began contacting the service team twice about the same issue, the team leader considered replacing the support system. A clearer interface and more visible case histories, she thought, might spare customers from repeating their stories. Before asking for a quote, she looked through recent repeat contacts to see where responses had stalled or differed.</p>
+          <p>The existing system already showed case histories. The trouble was that team members followed different instructions for the same situation. One agent told customers that the service team would call after an exchange request. Another had learned that the support team should send the update. Customers waited and called back, and the agent who took the next call could seldom tell who owned the follow-up.</p>
+          <p>The team leader updated the shared instructions to specify who owned each step, when it was due, and when to contact the customer again. The team rehearsed with real cases and revised the points that were still unclear. She then reviewed similar cases to see whether agents gave consistent answers and whether fewer customers called for updates. She would use those observations to decide whether the system needed replacing.</p>
+          <p>When a solution comes to mind before you’ve settled on the problem, write down the assumption behind it. This team leader had assumed that agents struggled to find the information they needed. The cases showed that they could find it, but had different ideas about what to do with it. Once she could name the problem precisely, she had a different set of options.</p>
+        </section>
+
+        <section class="message">
+          <h3>Key Message</h3>
+          <blockquote lang="en">“The quality of your decisions depends not only on what you know, but also on what you are willing to question.”</blockquote>
+        </section>
+
+        <section class="vocabulary">
+          <h3>Key Vocabulary</h3>
+          <dl>
+            <div><dt lang="en">Hesitation</dt><dd>A pause or reluctance caused by uncertainty.</dd></div>
+            <div><dt lang="en">Assumption</dt><dd>Something you accept as true before checking it.</dd></div>
+            <div><dt lang="en">Intuition</dt><dd>A sense of what is right or likely without conscious reasoning.</dd></div>
+            <div><dt lang="en">Inconsistent</dt><dd>Varying in ways that conflict or create confusion.</dd></div>
+            <div><dt lang="en">Underlying</dt><dd>Present beneath the surface and helping explain what you observe.</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>Practice · Check before you decide</h3>
+          <ol>
+            <li>Write down the problem you want to solve and one recent example you have observed.</li>
+            <li>Identify one assumption behind your judgment. What evidence could help you check it?</li>
+            <li>Consider what would happen if your choice turned out to be wrong. If it would be hard to undo, find a way to test the idea on a smaller scale first.</li>
+          </ol>
+        </section>
+      </article>
+
+      <section class="chapter closing" id="daily-stories" aria-labelledby="daily-title">
+        <h2 id="daily-title">Daily Stories</h2>
+        <div data-daily-stories="en"></div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <h2 id="closing-title">Before You Close the Book</h2>
+        <p>Choose one situation from your own life. If the same kind of thing keeps making you angry, write down what worries you in that moment. If there’s a habit you keep putting off, put what you need for the first step in plain sight. If you’re facing a decision, check one assumption you’ve been taking for granted.</p>
+        <p>Try one action and write down what actually happened. When you face a similar situation again, that record can help you decide what to keep doing and what to change.</p>
+        <a href="#contents">Back to contents ↑</a>
+      </section>
+    </main>
+  </div>
+  <footer class="footer" lang="en">The Better You</footer>
+  </div>
+  <div data-edition="ko" lang="ko" data-title="The Better You | 자기계발 챕터북" hidden>
+  <a class="skip-link" href="#ko-chapter-1">본문으로 건너뛰기</a>
+  <header class="cover" id="ko-cover">
+    <div class="cover-inner">
+      <p class="eyebrow">한영 자기계발 챕터북</p>
+      <h1 lang="en">The Better <em>You</em></h1>
+      <p class="cover-subtitle">나를 이해하고, 하루를 설계하고, 더 나은 결정을 내리는 법</p>
+      <p class="cover-description">세 편의 이야기로 배우고 일상에서 연습하는 자기계발</p>
+      <div class="cover-actions">
+        <a href="#ko-contents">목차 보기</a>
+        <button type="button" onclick="window.print()">인쇄 / PDF 저장</button>
+        <button type="button" class="language-switch" data-language="en" lang="en" hidden>Read in English</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="book">
+    <nav class="contents" id="ko-contents" aria-labelledby="ko-contents-title">
+      <h2 id="ko-contents-title">목차</h2>
+      <ol>
+        <li><a href="#ko-chapter-1"><span>01</span> 자기 인식의 힘</a></li>
+        <li><a href="#ko-chapter-2"><span>02</span> 작은 습관의 숨은 힘</a></li>
+        <li><a href="#ko-chapter-3"><span>03</span> 더 나은 결정의 기술</a></li>
+        <li><a href="#ko-daily-stories"><span aria-hidden="true">+</span> 매일 한 편</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <article class="chapter" id="ko-chapter-1" aria-labelledby="ko-chapter-1-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 01</p>
+          <h2 id="ko-chapter-1-title" lang="en">The Power of Self-Awareness</h2>
+          <div class="chapter-deck">
+            <p lang="en">The Person You Haven't Fully Met</p>
+            <p>당신이 아직 충분히 알아가지 못한 사람</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>핵심 이야기</h3>
+          <p>다음 날 고객에게 보낼 보고서를 검토하던 팀장은 표 하나가 누락된 것을 발견했다. 그는 팀원을 불러 “이런 기본적인 걸 왜 또 놓쳤어요?”라고 물었다. 팀원이 설명을 시작하자 그는 말을 끊고 보고서를 직접 수정했다. 회의가 끝난 뒤에도 화는 가라앉지 않았다. 표를 채우는 데는 몇 분이면 충분했는데, 왜 그렇게까지 화가 났을까?</p>
+          <p>집에 가기 전 그는 그 순간 떠올랐던 생각을 적어 보았다. ‘내가 직접 챙기지 않으면 또 빠질 거야.’ ‘고객에게 문제가 생기면 내가 설명해야 해.’ 메모를 읽다 보니 실수 자체보다 자신이 상황을 통제하지 못할 수도 있다는 두려움이 더 크게 느껴졌다. 그 두려움 때문에 그는 팀원의 설명을 듣기도 전에 답을 정해 버렸다.</p>
+          <p>며칠 뒤 비슷한 누락이 생겼다. 그는 말을 꺼내기 전 잠시 멈췄다. 그리고 “어느 단계에서 표가 빠졌는지 같이 볼까요?”라고 물었다. 팀원은 공유 폴더의 두 서식 가운데 어느 것이 최신인지 몰랐다고 답했다. 두 사람은 최신 서식의 위치를 정리하고, 다음 보고서를 보내기 전에 확인할 항목을 함께 정했다.</p>
+          <p>그가 바꾼 것은 실수에 대한 첫 반응이었다. 몸이 긴장하고 목소리가 높아지려는 순간을 알아차리면, 자신이 무엇을 걱정하는지 확인할 시간이 생긴다. 그 짧은 멈춤 덕분에 상대의 설명을 듣고 지금 필요한 지원을 물을 수 있다.</p>
+        </section>
+
+        <section class="message">
+          <h3>핵심 메시지</h3>
+          <blockquote lang="en">“The better you understand yourself, the more intentionally you can choose how to respond to the world.”</blockquote>
+          <p>자신을 깊이 이해할수록 세상에 어떻게 반응할지 더욱 의식적으로 선택할 수 있습니다.</p>
+        </section>
+
+        <section class="vocabulary">
+          <h3>주요 단어</h3>
+          <dl>
+            <div><dt lang="en">Overlook</dt><dd>놓치다, 간과하다</dd></div>
+            <div><dt lang="en">Self-awareness</dt><dd>자기 인식</dd></div>
+            <div><dt lang="en">Reflect on</dt><dd>~을 돌아보다, 깊이 생각하다</dd></div>
+            <div><dt lang="en">Motivation</dt><dd>동기, 행동을 이끄는 이유</dd></div>
+            <div><dt lang="en">Deliberate</dt><dd>의도적인, 신중하게 선택한</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>실천 과제 · 반응을 돌아보기</h3>
+          <ol>
+            <li>오늘 불편했던 순간을 떠올리고, 실제로 일어난 일을 한 문장으로 적어 보세요.</li>
+            <li>그때 느낀 감정과 자신이 보인 반응을 적으세요. 무엇이 걱정됐는지도 한 문장으로 써 보세요.</li>
+            <li>같은 상황이 다시 온다면 상대에게 어떤 질문을 먼저 하고 싶은지 적어 보세요.</li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="chapter" id="ko-chapter-2" aria-labelledby="ko-chapter-2-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 02</p>
+          <h2 id="ko-chapter-2-title" lang="en">The Hidden Power of Small Habits</h2>
+          <div class="chapter-deck">
+            <p lang="en">Design Your Life, Not Just Your Goals</p>
+            <p>목표만 세우지 말고 삶을 설계하라</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>핵심 이야기</h3>
+          <p>수진은 퇴근 후 영어를 30분씩 공부하기로 했다. 월요일에는 교재를 펴고 첫 페이지를 끝냈다. 화요일에는 저녁을 먹으며 텔레비전을 켰고, 수요일에는 휴대전화 알림에 답하다 시간이 흘렀다. 며칠 뒤 그녀는 영어책을 마지막으로 어디에 두었는지부터 떠올려야 했다.</p>
+          <p>수진은 저녁 식사 직후 자신이 하는 일을 살펴봤다. 소파에 앉으면 리모컨이 손에 닿았고 휴대전화는 늘 옆에 있었다. 반면 공부를 시작하려면 서랍에서 책을 찾아 지난번에 읽은 곳부터 확인해야 했다. 수진은 그날 밤 책을 식탁에 펼쳐 두고 다음에 읽을 문장에 표시했다. 저녁 식사 시간에는 필요 없는 알림이 울리지 않도록 설정하고 휴대전화 충전기를 현관 쪽으로 옮겼다.</p>
+          <p>이튿날 저녁, 그릇을 치운 뒤 식탁으로 돌아오자 표시해 둔 문장이 눈에 들어왔다. 수진은 그 문장을 소리 내어 두 번 읽었다. 시간이 있는 날에는 그다음 문장까지 읽었고, 늦게 들어온 날에는 표시해 둔 한 문장으로 마쳤다. 책을 덮기 전에는 다음에 읽을 곳을 펼쳐 두었다.</p>
+          <p>수진의 하루는 여전히 바빴다. 그래도 공부할 때마다 책을 찾고, 읽을 곳을 고르고, 휴대전화를 내려놓기로 다시 결심하는 일은 줄었다. 내일의 첫 행동을 미리 준비해 두면 피곤한 날에도 시작하기가 한결 쉽다.</p>
+        </section>
+
+        <section class="message">
+          <h3>핵심 메시지</h3>
+          <blockquote lang="en">“When your environment supports your intentions, discipline becomes less of a daily battle.”</blockquote>
+          <p>환경이 자신의 의도를 뒷받침하면 자기관리는 매일 치러야 하는 힘겨운 싸움에서 조금씩 벗어납니다.</p>
+        </section>
+
+        <section class="vocabulary">
+          <h3>주요 단어</h3>
+          <dl>
+            <div><dt lang="en">Ambitious</dt><dd>의욕적인, 목표가 큰</dd></div>
+            <div><dt lang="en">Enthusiasm</dt><dd>열의, 열정</dd></div>
+            <div><dt lang="en">Obstacle</dt><dd>장애물, 방해 요인</dd></div>
+            <div><dt lang="en">Desirable</dt><dd>바람직한, 갖고 싶은</dd></div>
+            <div><dt lang="en">Determination</dt><dd>결의, 해내려는 의지</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>실천 과제 · 시작하기 쉬운 환경 만들기</h3>
+          <ol>
+            <li>만들고 싶은 습관 하나를 골라, 바쁜 날에도 할 수 있는 첫 행동을 정하세요.</li>
+            <li>그 행동을 할 시간과 장소를 고르세요. 필요한 물건은 눈앞에 두고, 자주 주의를 빼앗는 물건은 손이 닿지 않는 곳에 두세요.</li>
+            <li>내일 한 번 시도하세요. 시작이 어려웠다면 어느 지점에서 멈췄는지 살펴보고 그 부분을 바꿔 보세요.</li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="chapter" id="ko-chapter-3" aria-labelledby="ko-chapter-3-title">
+        <header>
+          <p class="eyebrow" lang="en">CHAPTER 03</p>
+          <h2 id="ko-chapter-3-title" lang="en">The Art of Making Better Decisions</h2>
+          <div class="chapter-deck">
+            <p lang="en">Clarity Before Confidence</p>
+            <p>자신감보다 먼저 필요한 것은 명확한 이해</p>
+          </div>
+        </header>
+
+        <section class="story">
+          <h3>핵심 이야기</h3>
+          <p>고객 서비스 팀장은 같은 문의로 다시 연락하는 고객이 늘자 새 상담 시스템을 검토하기 시작했다. 화면이 더 편리하고 상담 이력이 잘 보이면 고객이 여러 번 설명할 일이 줄 것 같았다. 견적을 받기 전, 팀장은 최근 재문의 사례를 골라 답변이 지연되거나 달라진 지점을 살펴봤다.</p>
+          <p>상담 이력은 기존 시스템에도 남아 있었다. 문제는 같은 상황에 상담원마다 다른 기준을 적용했다는 데 있었다. 한 상담원은 교환 접수 뒤 서비스팀이 고객에게 연락한다고 안내했다. 다른 상담원은 상담팀이 직접 진행 상황을 알려야 한다고 배웠다. 고객은 연락을 기다리다 다시 전화를 걸었고, 다음 상담원은 누가 후속 조치를 맡았는지 알기 어려웠다.</p>
+          <p>팀장은 공통 지침에 담당자, 처리 기한, 고객에게 다시 연락할 시점을 명시했다. 팀원들과 실제 문의 사례로 연습하면서 지침이 모호한 부분도 고쳤다. 이후 같은 유형의 문의를 다시 검토해 안내가 서로 일치하는지, 고객이 진행 상황을 확인하려고 다시 연락하는 일이 줄었는지 확인했다. 그 결과를 바탕으로 시스템 교체를 다시 검토하기로 했다.</p>
+          <p>중요한 결정을 앞두고 해결책이 먼저 떠오르면, 그 해결책이 어떤 가정에 기대고 있는지 적어 보자. 이 팀장의 가정은 ‘상담원이 필요한 정보를 보기 어렵다’였다. 실제 사례를 확인하자 정보는 있었고, 그 정보를 바탕으로 누가 무엇을 해야 하는지가 불분명했다. 무엇을 고쳐야 하는지 알게 되면서 선택지도 달라졌다.</p>
+        </section>
+
+        <section class="message">
+          <h3>핵심 메시지</h3>
+          <blockquote lang="en">“The quality of your decisions depends not only on what you know, but also on what you are willing to question.”</blockquote>
+          <p>의사결정의 질은 무엇을 알고 있는지뿐 아니라 무엇에 의문을 제기할 준비가 되어 있는지에도 달려 있습니다.</p>
+        </section>
+
+        <section class="vocabulary">
+          <h3>주요 단어</h3>
+          <dl>
+            <div><dt lang="en">Hesitation</dt><dd>망설임, 주저함</dd></div>
+            <div><dt lang="en">Assumption</dt><dd>가정, 사실이라고 여기는 전제</dd></div>
+            <div><dt lang="en">Intuition</dt><dd>직관</dd></div>
+            <div><dt lang="en">Inconsistent</dt><dd>일관되지 않은</dd></div>
+            <div><dt lang="en">Underlying</dt><dd>근본적인, 밑에 깔린</dd></div>
+          </dl>
+        </section>
+
+        <section class="exercise">
+          <h3>실천 과제 · 결정을 내리기 전에 확인하기</h3>
+          <ol>
+            <li>해결하려는 문제를 적으세요. 최근에 관찰한 사례 하나를 함께 적어 보세요.</li>
+            <li>현재 판단의 바탕이 되는 가정을 하나 고르세요. 어떤 사실을 확인하면 그 가정이 맞는지 알 수 있을까요?</li>
+            <li>선택이 틀렸을 때 생길 결과를 생각해 보세요. 되돌리기 어렵다면, 먼저 작은 범위에서 확인할 방법을 적으세요.</li>
+          </ol>
+        </section>
+      </article>
+
+      <section class="chapter closing" id="ko-daily-stories" aria-labelledby="ko-daily-title">
+        <h2 id="ko-daily-title">매일 한 편</h2>
+        <div data-daily-stories="ko"></div>
+      </section>
+
+      <section class="closing" aria-labelledby="ko-closing-title">
+        <h2 id="ko-closing-title">책을 덮기 전에</h2>
+        <p>지금 떠오르는 상황 하나를 골라 보세요. 비슷한 일에 자꾸 화가 난다면 그때 무엇이 걱정됐는지 한 줄 적어 보세요. 미루는 습관이 있다면 첫 행동에 필요한 물건을 눈앞에 두세요. 결정을 앞두고 있다면 당연하다고 여긴 가정 하나를 확인해 보세요.</p>
+        <p>한 가지를 해 본 뒤 실제로 어떤 일이 있었는지 적어 두세요. 다음에 같은 상황을 만났을 때 그 기록을 펼쳐 보면, 무엇을 이어 가고 무엇을 바꿀지 판단하기가 쉬워집니다.</p>
+        <a href="#ko-contents">목차로 돌아가기 ↑</a>
+      </section>
+    </main>
+  </div>
+  <footer class="footer" lang="en">The Better You</footer>
+  </div>
+  <script>
+    const editions = Array.from(document.querySelectorAll("[data-edition]"));
+    for (const control of document.querySelectorAll("[data-language]")) {
+      control.hidden = false;
+      control.addEventListener("click", () => {
+        const language = control.dataset.language;
+        const selected = editions.find((edition) => edition.dataset.edition === language);
+        document.documentElement.lang = language;
+        document.title = selected.dataset.title;
+        for (const edition of editions) edition.hidden = edition !== selected;
+        selected.querySelector(".language-switch").focus();
+        window.scrollTo(0, 0);
+      });
+    }
+  </script>
+  <script>
+    async function loadDailyStories() {
+      const containers = [...document.querySelectorAll("[data-daily-stories]")];
+      try {
+        const response = await fetch("./stories.json", { cache: "no-cache" });
+        if (!response.ok) throw new Error("Daily stories unavailable");
+        const records = await response.json();
+        const stories = records.slice().sort((a, b) => b.date.localeCompare(a.date));
+        for (const container of containers) {
+          const { dailyStories: language } = container.dataset;
+          container.replaceChildren(...stories.map(({ date, ...editions }) => {
+            const story = editions[language];
+            const article = document.createElement("article");
+            article.className = "daily-story";
+            const time = document.createElement("time");
+            time.className = "eyebrow";
+            time.dateTime = date;
+            time.textContent = date;
+            const heading = document.createElement("h3");
+            heading.textContent = story.title;
+            const paragraphs = document.createElement("div");
+            paragraphs.className = "story";
+            for (const paragraph of story.story.trim().split(/\r?\n\s*\r?\n/)) {
+              const line = document.createElement("p");
+              line.textContent = paragraph;
+              paragraphs.append(line);
+            }
+            article.append(time, heading, paragraphs);
+            for (const [style, label, value] of [
+              ["message", language === "en" ? "Key message" : "핵심 메시지", story.message],
+              ["exercise", language === "en" ? "Practice" : "실천 과제", story.exercise]
+            ]) {
+              const box = document.createElement("div");
+              box.className = style;
+              const line = document.createElement("p");
+              const title = document.createElement("strong");
+              title.textContent = label;
+              line.append(title, " · ", value);
+              box.append(line);
+              article.append(box);
+            }
+            return article;
+          }));
+        }
+      } catch {
+        for (const container of containers) {
+          container.textContent = container.dataset.dailyStories === "en"
+            ? "Daily stories are temporarily unavailable." : "지금은 오늘의 이야기를 불러올 수 없습니다.";
+        }
+      }
+    }
+    loadDailyStories();
+  </script>
+</body>
+</html>
