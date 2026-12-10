@@ -3,131 +3,133 @@
     "date": "2026-12-10",
     "en": {
       "title": "The Art of Receiving Feedback",
-      "subtitle": "Turn a vague comment into a useful next step",
+      "subtitle": "Turn a Label Into an Observable Change",
       "story": [
-        "Jiho sent a short handover note before leaving work on Friday. On Monday, his colleague returned it with one comment in the margin: “I wasn’t sure what to do next.” Jiho had stayed late to finish the note. His first impulse was to point to the instructions he had already written.",
-        "The next time they spoke, he asked which line had left her unsure. She showed him a sentence that said to contact the supplier if the delivery slipped. Two couriers were listed, and she could not tell which one to call or how long to wait. Jiho had made that decision so many times that he had forgotten to write down his rule.",
-        "Together they rewrote the sentence. The new version named the person on duty, gave a deadline for checking the shipment, and included the number to call. On the next handover, Jiho asked a colleague to read one instruction aloud and explain what they would do. That took less time than writing another paragraph."
+        "The feedback arrived at the end of a half-hour review. “I’d like you to be more proactive.” Jiho wrote it down and left the room with a plan to send more updates. For the next week he copied his colleague on small decisions she had never asked to see. Then she missed the only message that mattered, the one about a delivery that might not arrive.",
+        "At the next review, he brought the sentence back. “When you said more proactive, what’s one moment you had in mind?” She remembered the previous Friday. At noon he had heard that a supplier might miss the cutoff. He waited for confirmation and told her at four. By then she had already promised the customer an afternoon delivery.",
+        "Jiho said he had been trying to avoid sounding an alarm about something that might still work out. His colleague understood the concern. They agreed on a narrower rule. Flag an unconfirmed delay early if someone else is about to make a promise that depends on it. Include the next time you expect to know more, so nobody has to chase the same update all afternoon.",
+        "Two weeks later, a different supplier ran into trouble. Jiho sent a two-line note. The delivery was still possible, but he would check again by one. His colleague held off on promising a time. The delay never happened. The note had done its job anyway by giving her a choice while she still had one."
       ],
-      "takeaway": "Feedback becomes useful when you can name one behavior to try differently.",
-      "lessonTitle": "Ask for an example you can act on",
+      "takeaway": "Ask what someone needed to see sooner, hear more clearly, or be able to do next.",
+      "lessonTitle": "Find the example, the impact, and the change",
       "lesson": [
-        "Comments such as “be clearer” describe the result someone wanted. To work out what to change, ask for a particular moment. Find out what the other person saw, read, or heard, and what they needed to do next.",
-        "Once you have an example, decide what to try on the next draft or conversation. Keep the experiment narrow enough to observe. Jiho changed one instruction and asked a reader to explain it back. That gave him an immediate way to see where the wording still needed work."
+        "A comment like “be more proactive” can make a whole part of your personality feel up for review. Translate it into something you can examine. Ask when the other person noticed the issue, what it made harder for them, and what behaviour would have helped. Jiho learned that the problem was when he flagged one kind of risk. Extra updates on unrelated matters did little for that.",
+        "Specific feedback is easier to evaluate as well as easier to use. Sometimes the example reveals a preference that you may need to discuss. Sometimes it points to a consequence you hadn’t considered. Either way, agree on one change to try and one way to tell whether it helped. Keep the conversation close to the work you can both observe."
       ],
-      "example": "If someone says your presentation was hard to follow, ask which slide first lost them and what question they still had. Revise that transition, then ask a reader to explain what changed between the two slides.",
+      "example": "“When did the update arrive too late for you to act? What decision were you making at the time? Next time I can mark the risk as unconfirmed and give you a time for my next update. Would that give you what you need?”",
       "exercise": [
-        "Choose one piece of feedback you’ve received recently. Write it down in the words the person actually used.",
-        "Ask for an example of when they noticed the problem. If you can’t ask them, choose one part of your work where you can look for it.",
-        "Make one change and decide how you’ll check it. Try asking the next person who uses your work what they understood and what they would do next."
+        "Write down a general comment you’ve received, using the person’s own words if you remember them.",
+        "Ask for one example, its practical impact, and what the person would have found helpful in that moment. Summarize what you heard and check it with them.",
+        "Try one change on the next comparable task. Afterwards, check whether it helped the other person make a decision or carry out their next step."
       ],
       "vocabulary": [
         {
-          "term": "Handover",
-          "meaning": "A transfer of information or responsibility from one person to another."
+          "term": "Proactive",
+          "meaning": "Acting ahead of an issue or need that you can foresee."
         },
         {
-          "term": "Impulse",
-          "meaning": "A sudden urge to act."
+          "term": "Unconfirmed",
+          "meaning": "Not yet verified or made certain."
         },
         {
-          "term": "Vague",
-          "meaning": "Unclear because important details are missing."
+          "term": "Impact",
+          "meaning": "The practical effect of an action or event."
         },
         {
-          "term": "Specific",
-          "meaning": "Precise and tied to a particular detail or example."
+          "term": "Preference",
+          "meaning": "A way of doing something that someone likes better."
         },
         {
-          "term": "Revise",
-          "meaning": "To change something after reviewing it."
+          "term": "Comparable",
+          "meaning": "Similar enough in relevant ways to compare meaningfully."
         }
       ],
       "expressions": [
         {
-          "phrase": "take something personally",
-          "meaning": "Treat a comment as a criticism of you as a person.",
-          "example": "I took the comment personally until I saw which sentence had caused confusion."
+          "phrase": "have something in mind",
+          "meaning": "Be thinking of a particular thing.",
+          "example": "What situation did you have in mind when you gave me that feedback?"
         },
         {
-          "phrase": "point something out",
-          "meaning": "Draw someone’s attention to a detail.",
-          "example": "She pointed out the line that made the next step unclear."
+          "phrase": "flag something early",
+          "meaning": "Draw attention to a possible problem while there is time to act.",
+          "example": "Please flag the delay early if it could change what we promise the customer."
         },
         {
-          "phrase": "read something back",
-          "meaning": "Repeat wording to check that it was recorded or understood correctly.",
-          "example": "Could you read the instruction back before you send the handover?"
+          "phrase": "hold off on something",
+          "meaning": "Wait before doing something.",
+          "example": "Let’s hold off on promising a delivery time until we hear back."
         },
         {
-          "phrase": "put something into practice",
-          "meaning": "Start using an idea in a real situation.",
-          "example": "I put the feedback into practice on my next handover."
+          "phrase": "check back",
+          "meaning": "Contact someone or look again for an update.",
+          "example": "I’ll check back with the supplier by one and let you know."
         }
       ]
     },
     "ko": {
       "title": "피드백을 받아들이는 기술",
-      "subtitle": "막연한 지적을 실행할 수 있는 다음 행동으로 바꾸기",
+      "subtitle": "막연한 평가를 관찰할 수 있는 변화로 바꾸기",
       "story": [
-        "지호는 금요일 퇴근 전 짧은 인수인계 문서를 보냈습니다. 월요일에 동료가 문서 여백에 ‘다음에 뭘 해야 할지 모르겠어요’라고 적어 돌려보냈습니다. 지호는 야근까지 하며 문서를 마쳤습니다. 처음에는 이미 지침을 써 뒀다고 반박하고 싶었습니다.",
-        "다음에 만나 어느 문장에서 막혔는지 물었습니다. 동료는 배송이 늦어지면 공급업체에 연락하라는 문장을 가리켰습니다. 문서에는 운송업체가 두 곳 적혀 있었고, 어느 쪽에 연락해야 하는지와 얼마나 기다려야 하는지가 빠져 있었습니다. 지호는 그 판단을 워낙 자주 해 와서 기준을 문서에 적어야 한다는 생각을 못 했습니다.",
-        "둘은 그 문장을 고쳤습니다. 새 문장에는 당번 담당자, 배송 상태를 확인할 시각, 연락할 번호가 들어갔습니다. 다음번 인수인계 때 지호는 동료에게 지침 한 줄을 소리 내어 읽고 어떻게 행동할지 말해 달라고 했습니다. 설명 문단을 하나 더 쓰는 것보다 짧은 시간이 걸렸습니다."
+        "30분간의 업무 검토가 끝날 무렵 피드백이 나왔습니다. “조금 더 주도적으로 해 주면 좋겠어요.” 지호는 그 말을 적고 나와 진행 상황을 더 자주 보내기로 했습니다. 일주일 동안 동료가 굳이 알 필요 없는 작은 결정에도 동료를 참조에 넣었습니다. 그러다 정작 중요했던 배송 지연 가능성 메시지가 여러 알림에 묻혔습니다.",
+        "다음 검토 때 지호는 그 말을 다시 꺼냈습니다. “더 주도적으로 해 달라고 하실 때 떠올리신 상황이 있었나요?” 동료는 지난 금요일을 이야기했습니다. 지호는 정오에 공급업체가 마감에 맞추지 못할 수도 있다는 소식을 들었습니다. 확인을 기다리다가 네 시에 알렸고, 그때는 동료가 고객에게 오후 배송을 약속한 뒤였습니다.",
+        "지호는 아직 해결될 수 있는 일로 미리 소란을 만들고 싶지 않았다고 설명했습니다. 동료도 그 이유를 이해했습니다. 두 사람은 더 구체적인 기준을 정했습니다. 확정되지 않은 지연이라도 다른 사람이 그 일정에 기대어 곧 약속하려 한다면 일찍 알립니다. 그리고 언제 다시 확인할지도 같이 알려 줘서 같은 상황을 오후 내내 물어볼 필요가 없게 합니다.",
+        "2주 뒤 다른 공급업체에서 문제가 생겼습니다. 지호가 두 줄로 알렸습니다. 배송은 아직 가능하고, 한 시까지 다시 확인하겠다고 했습니다. 동료는 시각을 확정해 약속하는 일을 미뤘습니다. 실제로 지연되지는 않았습니다. 그래도 그 짧은 메시지 덕분에 동료는 선택할 수 있는 시간에 정보를 받았습니다."
       ],
-      "takeaway": "다음에 다르게 해 볼 행동 하나를 정할 수 있을 때 피드백이 쓸모 있어집니다.",
-      "lessonTitle": "바로 적용할 수 있는 사례를 물어보기",
+      "takeaway": "상대가 무엇을 더 일찍 알아야 했는지, 무엇을 더 분명히 이해해야 했는지, 그다음 무슨 행동을 해야 했는지 물어보세요.",
+      "lessonTitle": "사례와 영향, 바꿔 볼 행동을 구분하기",
       "lesson": [
-        "‘더 명확하게 해주세요’ 같은 말에는 상대가 기대한 결과가 들어 있습니다. 무엇을 고쳐야 하는지 알려면 구체적인 순간을 물어보세요. 상대가 무엇을 보거나 듣고 읽었는지, 그다음에 어떤 행동을 해야 했는지 확인하세요.",
-        "사례를 하나 들었다면 다음 문서나 대화에서 바꿔 볼 일을 정하세요. 실제로 달라졌는지 관찰하기 쉬울 만큼 범위를 좁히면 됩니다. 지호는 지침 한 문장을 고친 뒤 읽는 사람에게 자기 말로 설명해 달라고 했습니다. 그래도 모호한 부분이 어디인지 바로 확인할 수 있었습니다."
+        "‘더 주도적으로 해 주세요’ 같은 말은 내 성격 전체를 평가받는 것처럼 느껴질 수 있습니다. 함께 살펴볼 수 있는 행동으로 바꿔 물어보세요. 상대가 언제 문제를 느꼈고, 그로 인해 무엇이 어려웠으며, 어떤 행동이 도움이 됐을지 확인하세요. 지호가 발견한 것은 특정 위험을 알린 시점이었습니다. 다른 진행 상황을 더 자주 공유하는 일이 그 문제를 해결해 주지는 않았습니다.",
+        "구체적인 피드백은 적용하기 쉬울 뿐 아니라 타당한지 판단하기도 쉽습니다. 사례를 듣다 보면 논의해야 할 업무 방식의 차이가 드러나기도 하고, 내가 미처 생각하지 못했던 영향이 보이기도 합니다. 다음번에 바꿀 행동 하나와 결과를 확인할 방법 하나를 합의하세요. 서로 실제로 관찰할 수 있는 일에 대화를 맞추면 됩니다."
       ],
-      "example": "발표가 따라가기 어려웠다는 말을 들었다면 어느 슬라이드부터 이해하기 힘들었는지, 그때 어떤 질문이 남았는지 물어보세요. 두 슬라이드 사이의 연결을 고친 뒤 다른 사람에게 어떤 내용이 이어지는지 설명해 달라고 하세요.",
+      "example": "“어떤 결정을 내릴 때 제 소식이 늦었나요? 다음번에는 확정 전이라는 점과 다시 연락드릴 시각을 같이 말씀드릴 수 있는데, 그렇게 하면 결정하시기에 충분할까요?”",
       "exercise": [
-        "최근 받은 피드백 하나를 고르세요. 상대가 실제로 사용한 표현 그대로 적어 보세요.",
-        "언제 그 문제가 드러났는지 사례를 하나 부탁하세요. 직접 묻기 어렵다면 내 작업물에서 그 문제가 나타났을 법한 부분을 하나 찾아보세요.",
-        "한 군데를 수정하고 효과를 확인할 방법을 정하세요. 다음에 그 작업물을 쓰는 사람에게 무엇을 이해했고 이어서 무엇을 할 것인지 물어보세요."
+        "최근에 받은 일반적인 피드백 하나를 적으세요. 기억난다면 상대가 사용한 말을 그대로 써 보세요.",
+        "사례 하나와 그 영향, 그 순간 도움이 됐을 행동을 물으세요. 들은 내용을 자기 말로 요약해서 맞게 이해했는지 확인하세요.",
+        "다음 비슷한 업무에서 한 가지를 바꿔 보세요. 바뀐 방식 덕분에 상대가 결정을 내리거나 다음 행동을 하기 쉬웠는지 확인하세요."
       ],
       "vocabulary": [
         {
-          "term": "Handover",
-          "meaning": "정보나 책임을 다른 사람에게 넘기는 일, 인수인계."
+          "term": "Proactive",
+          "meaning": "예상되는 문제나 필요에 앞서 행동하는. 선제적인."
         },
         {
-          "term": "Impulse",
-          "meaning": "갑자기 어떤 행동을 하고 싶은 마음, 충동."
+          "term": "Unconfirmed",
+          "meaning": "아직 확인되거나 확정되지 않은."
         },
         {
-          "term": "Vague",
-          "meaning": "세부 내용이 빠져 모호한."
+          "term": "Impact",
+          "meaning": "행동이나 사건이 실제로 미친 영향."
         },
         {
-          "term": "Specific",
-          "meaning": "특정한 사례나 세부 내용이 분명한, 구체적인."
+          "term": "Preference",
+          "meaning": "여러 방식 가운데 더 좋아하는 방식, 선호."
         },
         {
-          "term": "Revise",
-          "meaning": "검토한 뒤 내용을 수정하다."
+          "term": "Comparable",
+          "meaning": "중요한 조건이 비슷해서 비교할 수 있는."
         }
       ],
       "expressions": [
         {
-          "phrase": "take something personally",
-          "meaning": "상대의 말을 나 자신에 대한 비판으로 받아들이다.",
-          "example": "어느 문장이 혼란을 일으켰는지 보기 전까지는 그 말을 나에 대한 비판으로 받아들였어요."
+          "phrase": "have something in mind",
+          "meaning": "마음속에 구체적으로 떠올린 것이 있다.",
+          "example": "그 피드백을 주실 때 어떤 상황을 떠올리셨나요?"
         },
         {
-          "phrase": "point something out",
-          "meaning": "특정한 부분을 짚어서 알려 주다.",
-          "example": "그녀는 다음 단계가 모호하게 느껴진 문장을 짚어 줬어요."
+          "phrase": "flag something early",
+          "meaning": "대응할 시간이 남아 있을 때 문제를 미리 알리다.",
+          "example": "고객과의 약속이 달라질 수 있다면 지연 가능성을 일찍 알려 주세요."
         },
         {
-          "phrase": "read something back",
-          "meaning": "제대로 적거나 이해했는지 확인하려고 다시 읽어 주다.",
-          "example": "인수인계 문서를 보내기 전에 지침을 다시 읽어 주시겠어요?"
+          "phrase": "hold off on something",
+          "meaning": "~을 당장 하지 않고 잠시 미루다.",
+          "example": "답이 올 때까지 배송 시각을 확정해 약속하는 건 미룹시다."
         },
         {
-          "phrase": "put something into practice",
-          "meaning": "생각이나 조언을 실제로 적용하다.",
-          "example": "다음 인수인계에서 받은 피드백을 실제로 적용했어요."
+          "phrase": "check back",
+          "meaning": "진행 상황을 다시 확인하다.",
+          "example": "한 시까지 공급업체에 다시 확인하고 알려 드릴게요."
         }
       ]
     }
