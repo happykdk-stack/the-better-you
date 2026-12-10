@@ -154,9 +154,6 @@
     .exercise { padding: 1.2rem clamp(1rem, 4vw, 1.65rem); background: #e7ede2; }
     .exercise ol { padding-left: 1.4rem; margin: .5rem 0 0; }
     .exercise li + li { margin-top: .23rem; }
-    .daily-story + .daily-story { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-    .daily-story h3 { margin-top: .25rem; }
-    .daily-story .message, .daily-story .exercise { margin-top: .9rem; }
     .closing a { display: inline-block; margin-top: 1rem; font-size: .9rem; }
     .footer { display: flex; justify-content: center; border-top: 1px solid var(--line); padding: 1.2rem; color: var(--forest); font: italic 1.03rem/1.5 var(--serif); }
     @media (max-width: 760px) {
@@ -191,7 +188,6 @@
       .closing { margin-top: 6mm; padding-top: 4mm; }
     }
 
-    .daily-expressions { margin-top: 1.2rem; }
     .lesson p + p { margin-top: .85em; }
     .lesson .sample { margin-top: 1rem; padding: .85rem 1rem; border-left: 3px solid var(--bronze); background: var(--sheet); }
     .lesson .sample strong { display: block; color: var(--forest-deep); margin-bottom: .15rem; }
@@ -231,7 +227,6 @@
         <li><a href="#chapter-1"><span>01</span> The Power of Self-Awareness</a></li>
         <li><a href="#chapter-2"><span>02</span> The Hidden Power of Small Habits</a></li>
         <li><a href="#chapter-3"><span>03</span> The Art of Making Better Decisions</a></li>
-        <li><a href="#daily-stories"><span aria-hidden="true">+</span> Daily Stories</a></li>
       </ol>
     </nav>
 
@@ -482,11 +477,6 @@
         </section>
       </article>
 
-      <section class="chapter closing" id="daily-stories" aria-labelledby="daily-title">
-        <h2 id="daily-title">Daily Stories</h2>
-        <div data-daily-stories="en"></div>
-      </section>
-
       <section class="closing" aria-labelledby="closing-title">
         <h2 id="closing-title">A week of practice</h2>
         <p>Choose one situation you expect to face this week. Use it to try the three practices in this book.</p>
@@ -525,7 +515,6 @@
         <li><a href="#ko-chapter-1"><span>01</span> 자기 인식의 힘</a></li>
         <li><a href="#ko-chapter-2"><span>02</span> 작은 습관의 숨은 힘</a></li>
         <li><a href="#ko-chapter-3"><span>03</span> 더 나은 결정의 기술</a></li>
-        <li><a href="#ko-daily-stories"><span aria-hidden="true">+</span> 매일 한 편</a></li>
       </ol>
     </nav>
 
@@ -794,11 +783,6 @@
         </section>
       </article>
 
-      <section class="chapter closing" id="ko-daily-stories" aria-labelledby="ko-daily-title">
-        <h2 id="ko-daily-title">매일 한 편</h2>
-        <div data-daily-stories="ko"></div>
-      </section>
-
       <section class="closing" aria-labelledby="ko-closing-title">
         <h2 id="ko-closing-title">이번 주에 해 볼 일</h2>
         <p>이번 주에 다시 만날 것 같은 상황을 하나 고르세요. 그 상황에서 책의 세 가지 연습을 이어서 해 볼 수 있습니다.</p>
@@ -830,88 +814,112 @@
     }
   </script>
   <script>
-    async function loadDailyStories() {
-      const containers = [...document.querySelectorAll("[data-daily-stories]")];
-      try {
-        const response = await fetch("./stories.json", { cache: "no-cache" });
-        if (!response.ok) throw new Error("Daily stories unavailable");
-        const records = await response.json();
-        const stories = records.slice().sort((a, b) => b.date.localeCompare(a.date));
-        for (const container of containers) {
-          const { dailyStories: language } = container.dataset;
-          container.replaceChildren(...stories.map(({ date, ...editions }) => {
-            const story = editions[language];
-            const article = document.createElement("article");
-            article.className = "daily-story";
-            const time = document.createElement("time");
-            time.className = "eyebrow";
-            time.dateTime = date;
-            time.textContent = date;
-            const heading = document.createElement("h3");
-            heading.textContent = story.title;
-            const paragraphs = document.createElement("div");
-            paragraphs.className = "story";
-            for (const paragraph of story.story.trim().split(/\r?\n\s*\r?\n/)) {
-              const line = document.createElement("p");
-              line.textContent = paragraph;
-              paragraphs.append(line);
-            }
-            article.append(time, heading, paragraphs);
-            for (const [style, label, value] of [
-              ["message", language === "en" ? "Key message" : "핵심 메시지", story.message],
-              ["exercise", language === "en" ? "Practice" : "실천 과제", story.exercise]
-            ]) {
-              const box = document.createElement("div");
-              box.className = style;
-              const line = document.createElement("p");
-              const title = document.createElement("strong");
-              title.textContent = label;
-              line.append(title, " · ", value);
-              box.append(line);
-              article.append(box);
-            }
-            if (Array.isArray(editions.expressions) && editions.expressions.length > 0) {
-              const study = document.createElement("section");
-              study.className = "vocabulary daily-expressions";
-              const label = document.createElement("h4");
-              label.textContent = language === "en" ? "Idioms and useful expressions" : "숙어와 자주 쓰는 표현";
-              const list = document.createElement("dl");
-              list.className = "expressions";
-              for (const entry of editions.expressions) {
-                const row = document.createElement("div");
-                const term = document.createElement("dt");
-                term.lang = "en";
-                term.textContent = entry.phrase;
-                const description = document.createElement("dd");
-                const meaning = document.createElement("p");
-                meaning.textContent = language === "en" ? entry.enMeaning : entry.koMeaning;
-                const example = document.createElement("p");
-                example.lang = "en";
-                example.className = "example-text";
-                example.textContent = entry.example;
-                description.append(meaning, example);
-                if (language === "ko") {
-                  const translation = document.createElement("p");
-                  translation.textContent = entry.koExample;
-                  description.append(translation);
-                }
-                row.append(term, description);
-                list.append(row);
-              }
-              study.append(label, list);
-              article.append(study);
-            }
-            return article;
-          }));
-        }
-      } catch {
-        for (const container of containers) {
-          container.textContent = container.dataset.dailyStories === "en"
-            ? "Daily stories are temporarily unavailable." : "지금은 오늘의 이야기를 불러올 수 없습니다.";
+    async function loadAdditionalChapters() {
+      const response = await fetch("./chapters.json", { cache: "no-cache" });
+      if (!response.ok) return;
+      const records = await response.json();
+      if (!Array.isArray(records)) return;
+
+      function element(tag, content, className) {
+        const node = document.createElement(tag);
+        if (content) node.textContent = content;
+        if (className) node.className = className;
+        return node;
+      }
+
+      function section(title, className) {
+        const node = element("section", "", className);
+        node.append(element("h3", title));
+        return node;
+      }
+
+      const chapterCount = document.querySelectorAll('[data-edition="en"] article.chapter').length;
+      for (const [index, record] of records.entries()) {
+        const number = chapterCount + index + 1;
+        const padded = String(number).padStart(2, "0");
+        for (const language of ["en", "ko"]) {
+          const korean = language === "ko";
+          const chapter = record[language];
+          if (!chapter?.title) continue;
+          const edition = document.querySelector('[data-edition="' + language + '"]');
+          const closing = edition.querySelector("main > .closing");
+          const chapterId = (korean ? "ko-" : "") + "chapter-" + number;
+          const article = element("article", "", "chapter");
+          article.id = chapterId;
+          article.setAttribute("aria-labelledby", chapterId + "-title");
+
+          const header = element("header");
+          const eyebrow = element("p", "CHAPTER " + padded, "eyebrow");
+          eyebrow.lang = "en";
+          const heading = element("h2", korean ? record.en.title : chapter.title);
+          heading.lang = "en";
+          heading.id = chapterId + "-title";
+          const deck = element("div", "", "chapter-deck");
+          const subtitle = element("p", record.en.subtitle);
+          subtitle.lang = "en";
+          deck.append(subtitle);
+          if (korean) deck.append(element("p", chapter.title + " · " + chapter.subtitle));
+          header.append(eyebrow, heading, deck);
+
+          const story = section(korean ? "핵심 이야기" : "The Story", "story");
+          for (const paragraph of chapter.story) story.append(element("p", paragraph));
+
+          const message = section(korean ? "핵심 메시지" : "Key Message", "message");
+          const quote = element("blockquote", record.en.takeaway);
+          quote.lang = "en";
+          message.append(quote);
+          if (korean) message.append(element("p", chapter.takeaway));
+
+          const lesson = section(chapter.lessonTitle, "lesson");
+          for (const paragraph of chapter.lesson) lesson.append(element("p", paragraph));
+          const sample = element("p", "", "sample");
+          sample.append(element("strong", korean ? "실제 적용 예" : "An example to try"), chapter.example);
+          lesson.append(sample);
+
+          const practice = section(korean ? "실천 과제" : "Practice", "exercise");
+          const steps = element("ol");
+          for (const step of chapter.exercise) steps.append(element("li", step));
+          practice.append(steps);
+
+          const vocabulary = section(korean ? "주요 단어와 표현" : "Words and expressions", "vocabulary");
+          const words = element("dl");
+          for (const { term, meaning } of chapter.vocabulary) {
+            const row = element("div");
+            const word = element("dt", term);
+            word.lang = "en";
+            row.append(word, element("dd", meaning));
+            words.append(row);
+          }
+          const expressions = element("dl", "", "expressions");
+          for (const [i, entry] of chapter.expressions.entries()) {
+            const row = element("div");
+            const term = element("dt", entry.phrase);
+            term.lang = "en";
+            const definition = element("dd");
+            const example = element("p", record.en.expressions[i].example, "example-text");
+            example.lang = "en";
+            definition.append(element("p", entry.meaning), example);
+            if (korean) definition.append(element("p", entry.example));
+            row.append(term, definition);
+            expressions.append(row);
+          }
+          vocabulary.append(element("h4", korean ? "주요 단어" : "Key vocabulary"), words,
+            element("h4", korean ? "숙어와 자주 쓰는 표현" : "Idioms and useful expressions"), expressions);
+          article.append(header, story, message, lesson, practice, vocabulary);
+          closing.before(article);
+
+          const item = element("li");
+          const link = element("a");
+          link.href = "#" + chapterId;
+          link.append(element("span", padded), " " + chapter.title);
+          item.append(link);
+          edition.querySelector(".contents ol").append(item);
         }
       }
+      const target = document.getElementById(location.hash.slice(1));
+      if (target && /^(ko-)?chapter-\d+$/.test(target.id)) target.scrollIntoView();
     }
-    loadDailyStories();
+    loadAdditionalChapters().catch((error) => console.error("Could not load the latest chapters.", error));
   </script>
 </body>
 </html>
