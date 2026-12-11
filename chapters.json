@@ -3,135 +3,140 @@
     "date": "2026-12-10",
     "en": {
       "title": "The Art of Receiving Feedback",
-      "subtitle": "Turn a Label Into an Observable Change",
+      "subtitle": "Separate the advice, the relationship, and the sting",
       "story": [
-        "The feedback arrived at the end of a half-hour review. “I’d like you to be more proactive.” Jiho wrote it down and left the room with a plan to send more updates. For the next week he copied his colleague on small decisions she had never asked to see. Then she missed the only message that mattered, the one about a delivery that might not arrive.",
-        "At the next review, he brought the sentence back. “When you said more proactive, what’s one moment you had in mind?” She remembered the previous Friday. At noon he had heard that a supplier might miss the cutoff. He waited for confirmation and told her at four. By then she had already promised the customer an afternoon delivery.",
-        "Jiho said he had been trying to avoid sounding an alarm about something that might still work out. His colleague understood the concern. They agreed on a narrower rule. Flag an unconfirmed delay early if someone else is about to make a promise that depends on it. Include the next time you expect to know more, so nobody has to chase the same update all afternoon.",
-        "Two weeks later, a different supplier ran into trouble. Jiho sent a two-line note. The delivery was still possible, but he would check again by one. His colleague held off on promising a time. The delay never happened. The note had done its job anyway by giving her a choice while she still had one."
+        "At a rehearsal, a colleague told Daniel, “You lost me halfway through.” He had written the presentation twice. He also remembered that this colleague had interrupted him at their last meeting. Before she could explain, he began telling her why the middle slides were necessary.",
+        "Later he wrote down three things separately. He didn’t know which slide she meant. He was still irritated about the interruption. And he was worried she thought he was bad at presenting. The last two concerns deserved attention, but neither answered the first.",
+        "The next day he asked where she had stopped following. She pointed to a slide about delivery delays. He had presented two percentages and left out which orders each one counted. He added the denominators and tried the slide with another reader. That person could explain the numbers back to him. He still wanted to raise the interruption with his colleague, and now he had room to do that as a separate conversation."
       ],
-      "takeaway": "Ask what someone needed to see sooner, hear more clearly, or be able to do next.",
-      "lessonTitle": "Find the example, the impact, and the change",
+      "takeaway": "Find out what the feedback is about before deciding how much of it to use.",
+      "lessonTitle": "Turn the initial reaction into three questions",
       "lesson": [
-        "A comment like “be more proactive” can make a whole part of your personality feel up for review. Translate it into something you can examine. Ask when the other person noticed the issue, what it made harder for them, and what behaviour would have helped. Jiho learned that the problem was when he flagged one kind of risk. Extra updates on unrelated matters did little for that.",
-        "Specific feedback is easier to evaluate as well as easier to use. Sometimes the example reveals a preference that you may need to discuss. Sometimes it points to a consequence you hadn’t considered. Either way, agree on one change to try and one way to tell whether it helped. Keep the conversation close to the work you can both observe."
+        "Ask what the person observed, whether something about the relationship is shaping how you hear it, and what the comment seems to imply about you. You may get three different answers. Work on the part that a concrete example can clarify. Daniel could test a slide while leaving the relationship concern for another conversation.",
+        "You can ask for a clearer explanation without agreeing to a change. Try requesting the moment they noticed a problem and what they needed at that point. Once the advice has a shape, you can try it, ask another person for a view, or explain why you’ll use a different approach."
       ],
-      "example": "“When did the update arrive too late for you to act? What decision were you making at the time? Next time I can mark the risk as unconfirmed and give you a time for my next update. Would that give you what you need?”",
+      "example": "“Where did you stop following the presentation? What information would have helped you understand that slide?”",
       "exercise": [
-        "Write down a general comment you’ve received, using the person’s own words if you remember them.",
-        "Ask for one example, its practical impact, and what the person would have found helpful in that moment. Summarize what you heard and check it with them.",
-        "Try one change on the next comparable task. Afterwards, check whether it helped the other person make a decision or carry out their next step."
+        "Pick one piece of feedback you found difficult. Write what the person actually said in a single sentence.",
+        "Ask yourself which part bothered you most. Was it the accuracy, the relationship, or what you thought it said about you?",
+        "Ask for one concrete example. Select one change you can test and choose how you’ll tell whether it improved the work."
       ],
       "vocabulary": [
         {
-          "term": "Proactive",
-          "meaning": "Acting ahead of an issue or need that you can foresee."
+          "term": "Rehearsal",
+          "meaning": "A practice run before a presentation or performance."
         },
         {
-          "term": "Unconfirmed",
-          "meaning": "Not yet verified or made certain."
+          "term": "Interrupt",
+          "meaning": "Speak or act in a way that breaks into what someone is doing."
         },
         {
-          "term": "Impact",
-          "meaning": "The practical effect of an action or event."
+          "term": "Accuracy",
+          "meaning": "The quality of being correct or exact."
         },
         {
-          "term": "Preference",
-          "meaning": "A way of doing something that someone likes better."
+          "term": "Implication",
+          "meaning": "A meaning or consequence suggested by what was said."
         },
         {
-          "term": "Comparable",
-          "meaning": "Similar enough in relevant ways to compare meaningfully."
+          "term": "Denominator",
+          "meaning": "The total or base that a fraction or percentage refers to."
         }
       ],
       "expressions": [
         {
-          "phrase": "have something in mind",
-          "meaning": "Be thinking of a particular thing.",
-          "example": "What situation did you have in mind when you gave me that feedback?"
+          "phrase": "lose someone",
+          "meaning": "Make it difficult for someone to follow what you’re explaining.",
+          "example": "I lost a few listeners when I introduced two percentages at once."
         },
         {
-          "phrase": "flag something early",
-          "meaning": "Draw attention to a possible problem while there is time to act.",
-          "example": "Please flag the delay early if it could change what we promise the customer."
+          "phrase": "take something personally",
+          "meaning": "Hear a comment as a judgment of you as a person.",
+          "example": "I took it personally before I asked which slide she meant."
         },
         {
-          "phrase": "hold off on something",
-          "meaning": "Wait before doing something.",
-          "example": "Let’s hold off on promising a delivery time until we hear back."
+          "phrase": "point to something",
+          "meaning": "Direct someone’s attention to a specific thing.",
+          "example": "She pointed to the slide with the missing labels."
         },
         {
-          "phrase": "check back",
-          "meaning": "Contact someone or look again for an update.",
-          "example": "I’ll check back with the supplier by one and let you know."
+          "phrase": "bring something up",
+          "meaning": "Introduce a topic in conversation.",
+          "example": "I brought up the interruption after we finished reviewing the slide."
         }
       ]
     },
     "ko": {
       "title": "피드백을 받아들이는 기술",
-      "subtitle": "막연한 평가를 관찰할 수 있는 변화로 바꾸기",
+      "subtitle": "조언의 내용, 관계, 마음에 걸린 부분을 나누기",
       "story": [
-        "30분간의 업무 검토가 끝날 무렵 피드백이 나왔습니다. “조금 더 주도적으로 해 주면 좋겠어요.” 지호는 그 말을 적고 나와 진행 상황을 더 자주 보내기로 했습니다. 일주일 동안 동료가 굳이 알 필요 없는 작은 결정에도 동료를 참조에 넣었습니다. 그러다 정작 중요했던 배송 지연 가능성 메시지가 여러 알림에 묻혔습니다.",
-        "다음 검토 때 지호는 그 말을 다시 꺼냈습니다. “더 주도적으로 해 달라고 하실 때 떠올리신 상황이 있었나요?” 동료는 지난 금요일을 이야기했습니다. 지호는 정오에 공급업체가 마감에 맞추지 못할 수도 있다는 소식을 들었습니다. 확인을 기다리다가 네 시에 알렸고, 그때는 동료가 고객에게 오후 배송을 약속한 뒤였습니다.",
-        "지호는 아직 해결될 수 있는 일로 미리 소란을 만들고 싶지 않았다고 설명했습니다. 동료도 그 이유를 이해했습니다. 두 사람은 더 구체적인 기준을 정했습니다. 확정되지 않은 지연이라도 다른 사람이 그 일정에 기대어 곧 약속하려 한다면 일찍 알립니다. 그리고 언제 다시 확인할지도 같이 알려 줘서 같은 상황을 오후 내내 물어볼 필요가 없게 합니다.",
-        "2주 뒤 다른 공급업체에서 문제가 생겼습니다. 지호가 두 줄로 알렸습니다. 배송은 아직 가능하고, 한 시까지 다시 확인하겠다고 했습니다. 동료는 시각을 확정해 약속하는 일을 미뤘습니다. 실제로 지연되지는 않았습니다. 그래도 그 짧은 메시지 덕분에 동료는 선택할 수 있는 시간에 정보를 받았습니다."
+        "발표 리허설에서 동료가 대니얼에게 “중간부터 따라가기 어려웠어요”라고 말했습니다. 대니얼은 발표 자료를 두 번이나 다시 썼습니다. 지난 회의에서 이 동료가 자기 말을 끊었던 일도 떠올랐습니다. 설명을 듣기도 전에 중간 슬라이드가 꼭 필요한 이유를 말하기 시작했습니다.",
+        "나중에 그는 세 가지를 각각 적었습니다. 어느 슬라이드를 뜻하는지 몰랐습니다. 지난번에 말을 끊긴 일은 여전히 불쾌했습니다. 그리고 동료가 자신을 발표에 서툰 사람으로 볼까 걱정했습니다. 뒤의 두 가지도 살펴볼 만했지만, 어느 슬라이드에서 막혔는지는 알려 주지 않았습니다.",
+        "다음 날 그는 어디서부터 따라가기 어려웠는지 물었습니다. 동료는 배송 지연을 설명한 슬라이드를 가리켰습니다. 대니얼은 비율 두 개를 제시하고 각각이 어떤 주문을 기준으로 계산됐는지 빠뜨렸습니다. 기준을 적고 다른 사람에게 보여 주자 그 사람은 숫자의 의미를 설명할 수 있었습니다. 말을 끊겼던 일도 동료에게 이야기하고 싶었고, 이제 그 문제만 따로 꺼낼 수 있었습니다."
       ],
-      "takeaway": "상대가 무엇을 더 일찍 알아야 했는지, 무엇을 더 분명히 이해해야 했는지, 그다음 무슨 행동을 해야 했는지 물어보세요.",
-      "lessonTitle": "사례와 영향, 바꿔 볼 행동을 구분하기",
+      "takeaway": "피드백이 가리키는 상황부터 알아야 어떤 조언을 얼마나 받아들일지 정할 수 있습니다.",
+      "lessonTitle": "첫 반응을 세 가지 질문으로 바꾸기",
       "lesson": [
-        "‘더 주도적으로 해 주세요’ 같은 말은 내 성격 전체를 평가받는 것처럼 느껴질 수 있습니다. 함께 살펴볼 수 있는 행동으로 바꿔 물어보세요. 상대가 언제 문제를 느꼈고, 그로 인해 무엇이 어려웠으며, 어떤 행동이 도움이 됐을지 확인하세요. 지호가 발견한 것은 특정 위험을 알린 시점이었습니다. 다른 진행 상황을 더 자주 공유하는 일이 그 문제를 해결해 주지는 않았습니다.",
-        "구체적인 피드백은 적용하기 쉬울 뿐 아니라 타당한지 판단하기도 쉽습니다. 사례를 듣다 보면 논의해야 할 업무 방식의 차이가 드러나기도 하고, 내가 미처 생각하지 못했던 영향이 보이기도 합니다. 다음번에 바꿀 행동 하나와 결과를 확인할 방법 하나를 합의하세요. 서로 실제로 관찰할 수 있는 일에 대화를 맞추면 됩니다."
+        "상대가 무엇을 관찰했는지, 그 사람과의 관계가 말을 듣는 방식에 영향을 주는지, 그 말이 나에 대해 무엇을 뜻하는 것처럼 느껴지는지 물어보세요. 세 질문의 답은 서로 다를 수 있습니다. 구체적인 사례로 확인할 수 있는 부분부터 살피세요. 대니얼은 동료와의 관계 이야기를 따로 남겨 두고도 슬라이드를 시험할 수 있었습니다.",
+        "변경을 약속하기 전에 더 자세한 설명을 요청할 수 있습니다. 상대가 어느 순간 문제를 느꼈고 그때 무엇이 필요했는지 물어보세요. 조언이 구체적이 되면 직접 시험하거나, 다른 사람의 견해를 듣거나, 다른 방법을 택한 이유를 설명할 수 있습니다."
       ],
-      "example": "“어떤 결정을 내릴 때 제 소식이 늦었나요? 다음번에는 확정 전이라는 점과 다시 연락드릴 시각을 같이 말씀드릴 수 있는데, 그렇게 하면 결정하시기에 충분할까요?”",
+      "example": "“발표의 어느 부분부터 따라가기 어려웠나요? 그 슬라이드를 이해하려면 어떤 정보가 더 있었으면 좋았을까요?”",
       "exercise": [
-        "최근에 받은 일반적인 피드백 하나를 적으세요. 기억난다면 상대가 사용한 말을 그대로 써 보세요.",
-        "사례 하나와 그 영향, 그 순간 도움이 됐을 행동을 물으세요. 들은 내용을 자기 말로 요약해서 맞게 이해했는지 확인하세요.",
-        "다음 비슷한 업무에서 한 가지를 바꿔 보세요. 바뀐 방식 덕분에 상대가 결정을 내리거나 다음 행동을 하기 쉬웠는지 확인하세요."
+        "듣기 어려웠던 피드백을 고르세요. 상대가 실제로 한 말을 한 문장으로 적으세요.",
+        "가장 마음에 걸린 부분을 찾아보세요. 내용의 정확성이었나요, 상대와의 관계였나요, 아니면 나에 대한 평가처럼 느껴졌나요?",
+        "사례를 하나 물어보고 시험할 변화 하나를 고르세요. 무엇을 보면 작업이 나아졌다고 판단할지도 정하세요."
       ],
       "vocabulary": [
         {
-          "term": "Proactive",
-          "meaning": "예상되는 문제나 필요에 앞서 행동하는. 선제적인."
+          "term": "Rehearsal",
+          "meaning": "발표나 공연 전의 예행연습."
         },
         {
-          "term": "Unconfirmed",
-          "meaning": "아직 확인되거나 확정되지 않은."
+          "term": "Interrupt",
+          "meaning": "상대의 말이나 행동을 중간에 끊다."
         },
         {
-          "term": "Impact",
-          "meaning": "행동이나 사건이 실제로 미친 영향."
+          "term": "Accuracy",
+          "meaning": "맞거나 정확한 정도."
         },
         {
-          "term": "Preference",
-          "meaning": "여러 방식 가운데 더 좋아하는 방식, 선호."
+          "term": "Implication",
+          "meaning": "말이 암시하는 의미나 결과."
         },
         {
-          "term": "Comparable",
-          "meaning": "중요한 조건이 비슷해서 비교할 수 있는."
+          "term": "Denominator",
+          "meaning": "분수나 비율을 산출할 때 기준이 되는 분모."
         }
       ],
       "expressions": [
         {
-          "phrase": "have something in mind",
-          "meaning": "마음속에 구체적으로 떠올린 것이 있다.",
-          "example": "그 피드백을 주실 때 어떤 상황을 떠올리셨나요?"
+          "phrase": "lose someone",
+          "meaning": "상대가 설명을 따라오지 못하게 하다.",
+          "example": "비율 두 개를 한꺼번에 설명하자 일부 청중이 따라오지 못했어요."
         },
         {
-          "phrase": "flag something early",
-          "meaning": "대응할 시간이 남아 있을 때 문제를 미리 알리다.",
-          "example": "고객과의 약속이 달라질 수 있다면 지연 가능성을 일찍 알려 주세요."
+          "phrase": "take something personally",
+          "meaning": "어떤 말을 자신에 대한 평가로 받아들이다.",
+          "example": "어느 슬라이드인지 묻기 전에 그 말을 제 개인에 대한 평가로 받아들였어요."
         },
         {
-          "phrase": "hold off on something",
-          "meaning": "~을 당장 하지 않고 잠시 미루다.",
-          "example": "답이 올 때까지 배송 시각을 확정해 약속하는 건 미룹시다."
+          "phrase": "point to something",
+          "meaning": "특정한 것을 가리키거나 짚어 주다.",
+          "example": "그녀는 표기가 빠진 슬라이드를 짚어 줬어요."
         },
         {
-          "phrase": "check back",
-          "meaning": "진행 상황을 다시 확인하다.",
-          "example": "한 시까지 공급업체에 다시 확인하고 알려 드릴게요."
+          "phrase": "bring something up",
+          "meaning": "대화 중에 어떤 이야기를 꺼내다.",
+          "example": "슬라이드 검토를 마친 뒤 말이 끊겼던 일을 꺼냈어요."
         }
       ]
+    },
+    "source": {
+      "speaker": "Sheila Heen",
+      "title": "How to use others’ feedback to learn and grow",
+      "url": "https://www.youtube.com/watch?v=FQNbaKkYk_Q",
+      "enIdea": "Heen identifies three reasons feedback can be hard to hear. We question its accuracy, react to the person delivering it, or feel that it threatens how we see ourselves.",
+      "koIdea": "실라 힌은 피드백을 듣기 어려운 이유를 세 가지로 살펴봅니다. 내용이 맞는지 의심하거나, 말을 전한 사람과의 관계에 반응하거나, 그 말이 나 자신에 대한 평가처럼 느껴질 수 있다는 것입니다."
     }
   }
 ]
