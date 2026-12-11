@@ -2,132 +2,130 @@
   {
     "date": "2026-12-10",
     "en": {
-      "title": "The Art of Receiving Feedback",
-      "subtitle": "Separate the advice, the relationship, and the sting",
+      "title": "Ask for an Example",
+      "subtitle": "What can I do differently next time?",
       "story": [
-        "At a rehearsal, a colleague told Daniel, “You lost me halfway through.” He had written the presentation twice. He also remembered that this colleague had interrupted him at their last meeting. Before she could explain, he began telling her why the middle slides were necessary.",
-        "Later he wrote down three things separately. He didn’t know which slide she meant. He was still irritated about the interruption. And he was worried she thought he was bad at presenting. The last two concerns deserved attention, but neither answered the first.",
-        "The next day he asked where she had stopped following. She pointed to a slide about delivery delays. He had presented two percentages and left out which orders each one counted. He added the denominators and tried the slide with another reader. That person could explain the numbers back to him. He still wanted to raise the interruption with his colleague, and now he had room to do that as a separate conversation."
+        "Yuna sent her brother a message about a family dinner. He said, “That was hard to follow.” Yuna felt upset. She had spent time making the plan.",
+        "She wanted to tell him to read it again. Instead, she asked, “Which part was unclear?” He said he could find the day and time, but he could not tell which restaurant they had picked.",
+        "Yuna put the restaurant name on the first line. Her brother sent a thumbs-up. Now she knew what to change in her next message."
       ],
-      "takeaway": "Find out what the feedback is about before deciding how much of it to use.",
-      "lessonTitle": "Turn the initial reaction into three questions",
+      "takeaway": "One example can show you what to change.",
+      "lessonTitle": "Ask about a specific moment",
       "lesson": [
-        "Ask what the person observed, whether something about the relationship is shaping how you hear it, and what the comment seems to imply about you. You may get three different answers. Work on the part that a concrete example can clarify. Daniel could test a slide while leaving the relationship concern for another conversation.",
-        "You can ask for a clearer explanation without agreeing to a change. Try requesting the moment they noticed a problem and what they needed at that point. Once the advice has a shape, you can try it, ask another person for a view, or explain why you’ll use a different approach."
+        "A comment like “That was hard to follow” leaves you with a lot of guesses. Ask where the person got lost or what information they needed. Then choose one thing to try next time."
       ],
-      "example": "“Where did you stop following the presentation? What information would have helped you understand that slide?”",
+      "example": "“Which part confused you? What could I add to make it clear?”",
       "exercise": [
-        "Pick one piece of feedback you found difficult. Write what the person actually said in a single sentence.",
-        "Ask yourself which part bothered you most. Was it the accuracy, the relationship, or what you thought it said about you?",
-        "Ask for one concrete example. Select one change you can test and choose how you’ll tell whether it improved the work."
+        "Think of a comment you found hard to hear.",
+        "Ask for one example of what the person meant.",
+        "Choose one small change to try next time."
       ],
       "vocabulary": [
         {
-          "term": "Rehearsal",
-          "meaning": "A practice run before a presentation or performance."
+          "term": "Feedback",
+          "meaning": "A comment about how something went or how to improve it."
         },
         {
-          "term": "Interrupt",
-          "meaning": "Speak or act in a way that breaks into what someone is doing."
+          "term": "Example",
+          "meaning": "One case that helps explain something."
         },
         {
-          "term": "Accuracy",
-          "meaning": "The quality of being correct or exact."
+          "term": "Clear",
+          "meaning": "Easy to understand."
         },
         {
-          "term": "Implication",
-          "meaning": "A meaning or consequence suggested by what was said."
+          "term": "Confuse",
+          "meaning": "Make something hard for someone to understand."
         },
         {
-          "term": "Denominator",
-          "meaning": "The total or base that a fraction or percentage refers to."
+          "term": "Improve",
+          "meaning": "Make something better."
         }
       ],
       "expressions": [
         {
-          "phrase": "lose someone",
-          "meaning": "Make it difficult for someone to follow what you’re explaining.",
-          "example": "I lost a few listeners when I introduced two percentages at once."
+          "phrase": "be hard to follow",
+          "meaning": "Be hard to understand as you read or listen.",
+          "example": "The message was hard to follow."
         },
         {
-          "phrase": "take something personally",
-          "meaning": "Hear a comment as a judgment of you as a person.",
-          "example": "I took it personally before I asked which slide she meant."
+          "phrase": "get lost",
+          "meaning": "Stop understanding what someone is saying.",
+          "example": "Where did you get lost?"
         },
         {
-          "phrase": "point to something",
-          "meaning": "Direct someone’s attention to a specific thing.",
-          "example": "She pointed to the slide with the missing labels."
+          "phrase": "read something over",
+          "meaning": "Read something again to check it.",
+          "example": "I read the message over before I sent it."
         },
         {
-          "phrase": "bring something up",
-          "meaning": "Introduce a topic in conversation.",
-          "example": "I brought up the interruption after we finished reviewing the slide."
+          "phrase": "give someone a thumbs-up",
+          "meaning": "Show someone that you agree or like something.",
+          "example": "My brother gave me a thumbs-up."
         }
       ]
     },
     "ko": {
-      "title": "피드백을 받아들이는 기술",
-      "subtitle": "조언의 내용, 관계, 마음에 걸린 부분을 나누기",
+      "title": "구체적인 예를 물어보기",
+      "subtitle": "다음번에 무엇을 바꿔 볼까요?",
       "story": [
-        "발표 리허설에서 동료가 대니얼에게 “중간부터 따라가기 어려웠어요”라고 말했습니다. 대니얼은 발표 자료를 두 번이나 다시 썼습니다. 지난 회의에서 이 동료가 자기 말을 끊었던 일도 떠올랐습니다. 설명을 듣기도 전에 중간 슬라이드가 꼭 필요한 이유를 말하기 시작했습니다.",
-        "나중에 그는 세 가지를 각각 적었습니다. 어느 슬라이드를 뜻하는지 몰랐습니다. 지난번에 말을 끊긴 일은 여전히 불쾌했습니다. 그리고 동료가 자신을 발표에 서툰 사람으로 볼까 걱정했습니다. 뒤의 두 가지도 살펴볼 만했지만, 어느 슬라이드에서 막혔는지는 알려 주지 않았습니다.",
-        "다음 날 그는 어디서부터 따라가기 어려웠는지 물었습니다. 동료는 배송 지연을 설명한 슬라이드를 가리켰습니다. 대니얼은 비율 두 개를 제시하고 각각이 어떤 주문을 기준으로 계산됐는지 빠뜨렸습니다. 기준을 적고 다른 사람에게 보여 주자 그 사람은 숫자의 의미를 설명할 수 있었습니다. 말을 끊겼던 일도 동료에게 이야기하고 싶었고, 이제 그 문제만 따로 꺼낼 수 있었습니다."
+        "유나는 가족 저녁 모임에 대해 남동생에게 메시지를 보냈습니다. 동생은 “무슨 말인지 따라가기 어려웠어”라고 답했습니다. 유나는 시간을 들여 일정을 짰기 때문에 속이 상했습니다.",
+        "다시 읽어 보라고 말하고 싶었습니다. 유나는 먼저 “어느 부분이 헷갈렸어?”라고 물었습니다. 동생은 날짜와 시간은 찾았지만 어느 식당으로 정했는지 모르겠다고 했습니다.",
+        "유나는 첫 줄에 식당 이름을 넣었습니다. 동생은 엄지척 이모티콘을 보냈습니다. 유나는 다음 메시지에서 무엇을 바꾸면 될지 알게 됐습니다."
       ],
-      "takeaway": "피드백이 가리키는 상황부터 알아야 어떤 조언을 얼마나 받아들일지 정할 수 있습니다.",
-      "lessonTitle": "첫 반응을 세 가지 질문으로 바꾸기",
+      "takeaway": "구체적인 예 하나가 무엇을 바꿀지 알려 줄 수 있습니다.",
+      "lessonTitle": "어느 부분에서 막혔는지 묻기",
       "lesson": [
-        "상대가 무엇을 관찰했는지, 그 사람과의 관계가 말을 듣는 방식에 영향을 주는지, 그 말이 나에 대해 무엇을 뜻하는 것처럼 느껴지는지 물어보세요. 세 질문의 답은 서로 다를 수 있습니다. 구체적인 사례로 확인할 수 있는 부분부터 살피세요. 대니얼은 동료와의 관계 이야기를 따로 남겨 두고도 슬라이드를 시험할 수 있었습니다.",
-        "변경을 약속하기 전에 더 자세한 설명을 요청할 수 있습니다. 상대가 어느 순간 문제를 느꼈고 그때 무엇이 필요했는지 물어보세요. 조언이 구체적이 되면 직접 시험하거나, 다른 사람의 견해를 듣거나, 다른 방법을 택한 이유를 설명할 수 있습니다."
+        "‘따라가기 어려웠어’라는 말을 들으면 이유를 이것저것 추측하게 됩니다. 상대가 어느 부분에서 막혔는지, 어떤 정보가 필요했는지 물어보세요. 그런 다음 다음번에 해 볼 작은 변화 하나를 정하세요."
       ],
-      "example": "“발표의 어느 부분부터 따라가기 어려웠나요? 그 슬라이드를 이해하려면 어떤 정보가 더 있었으면 좋았을까요?”",
+      "example": "“어느 부분이 헷갈렸어? 뭘 더 적으면 알기 쉬울까?”",
       "exercise": [
-        "듣기 어려웠던 피드백을 고르세요. 상대가 실제로 한 말을 한 문장으로 적으세요.",
-        "가장 마음에 걸린 부분을 찾아보세요. 내용의 정확성이었나요, 상대와의 관계였나요, 아니면 나에 대한 평가처럼 느껴졌나요?",
-        "사례를 하나 물어보고 시험할 변화 하나를 고르세요. 무엇을 보면 작업이 나아졌다고 판단할지도 정하세요."
+        "듣기 어려웠던 말 하나를 떠올리세요.",
+        "상대가 어떤 뜻으로 말했는지 알 수 있는 예를 하나 물어보세요.",
+        "다음번에 바꿔 볼 작은 행동을 하나 정하세요."
       ],
       "vocabulary": [
         {
-          "term": "Rehearsal",
-          "meaning": "발표나 공연 전의 예행연습."
+          "term": "Feedback",
+          "meaning": "일이 어땠는지 또는 개선할 점을 알려 주는 말."
         },
         {
-          "term": "Interrupt",
-          "meaning": "상대의 말이나 행동을 중간에 끊다."
+          "term": "Example",
+          "meaning": "이해를 돕는 구체적인 예."
         },
         {
-          "term": "Accuracy",
-          "meaning": "맞거나 정확한 정도."
+          "term": "Clear",
+          "meaning": "이해하기 쉬운, 분명한."
         },
         {
-          "term": "Implication",
-          "meaning": "말이 암시하는 의미나 결과."
+          "term": "Confuse",
+          "meaning": "무엇을 헷갈리게 하다."
         },
         {
-          "term": "Denominator",
-          "meaning": "분수나 비율을 산출할 때 기준이 되는 분모."
+          "term": "Improve",
+          "meaning": "더 좋게 만들다. 개선하다."
         }
       ],
       "expressions": [
         {
-          "phrase": "lose someone",
-          "meaning": "상대가 설명을 따라오지 못하게 하다.",
-          "example": "비율 두 개를 한꺼번에 설명하자 일부 청중이 따라오지 못했어요."
+          "phrase": "be hard to follow",
+          "meaning": "읽거나 들으면서 따라가기 어렵다.",
+          "example": "그 메시지는 무슨 말인지 따라가기 어려웠어요."
         },
         {
-          "phrase": "take something personally",
-          "meaning": "어떤 말을 자신에 대한 평가로 받아들이다.",
-          "example": "어느 슬라이드인지 묻기 전에 그 말을 제 개인에 대한 평가로 받아들였어요."
+          "phrase": "get lost",
+          "meaning": "이야기를 따라가지 못하게 되다.",
+          "example": "어느 부분부터 헷갈렸어요?"
         },
         {
-          "phrase": "point to something",
-          "meaning": "특정한 것을 가리키거나 짚어 주다.",
-          "example": "그녀는 표기가 빠진 슬라이드를 짚어 줬어요."
+          "phrase": "read something over",
+          "meaning": "확인하려고 다시 읽어 보다.",
+          "example": "보내기 전에 메시지를 다시 읽어 봤어요."
         },
         {
-          "phrase": "bring something up",
-          "meaning": "대화 중에 어떤 이야기를 꺼내다.",
-          "example": "슬라이드 검토를 마친 뒤 말이 끊겼던 일을 꺼냈어요."
+          "phrase": "give someone a thumbs-up",
+          "meaning": "엄지를 들어 동의나 긍정을 표시하다.",
+          "example": "남동생이 엄지척을 해 줬어요."
         }
       ]
     },
@@ -135,8 +133,8 @@
       "speaker": "Sheila Heen",
       "title": "How to use others’ feedback to learn and grow",
       "url": "https://www.youtube.com/watch?v=FQNbaKkYk_Q",
-      "enIdea": "Heen identifies three reasons feedback can be hard to hear. We question its accuracy, react to the person delivering it, or feel that it threatens how we see ourselves.",
-      "koIdea": "실라 힌은 피드백을 듣기 어려운 이유를 세 가지로 살펴봅니다. 내용이 맞는지 의심하거나, 말을 전한 사람과의 관계에 반응하거나, 그 말이 나 자신에 대한 평가처럼 느껴질 수 있다는 것입니다."
+      "enIdea": "Sheila Heen looks at why feedback can be hard to hear. We may doubt the advice, find the person hard to listen to, or feel judged.",
+      "koIdea": "실라 힌은 조언을 듣기 어려운 이유를 살펴봅니다. 조언이 맞는지 의심될 때도 있고, 상대의 말이라 듣기 어렵거나, 나에 대한 평가처럼 느껴질 때도 있습니다."
     }
   }
 ]
